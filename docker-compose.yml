@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  voting-app:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_DEBUG=0
+      - PORT=5000
+    volumes:
+      - ./Election.db:/app/Election.db
+      - ./static/uploads:/app/static/uploads
+      - ./static/protocard:/app/static/protocard

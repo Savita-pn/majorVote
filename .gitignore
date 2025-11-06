@@ -1,0 +1,33 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+*.db
+*.sqlite3
+
+# Uploads
+static/uploads/
+static/protocard/
+
+# Session files
+flask_session/
+
+# Environment variables
+.env
+
+# Large model files
+*.dat
+*.pyd
+
+# OS
+.DS_Store
+Thumbs.db
